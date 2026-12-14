@@ -1,11 +1,69 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-28",
+  "updated_at": "2026-12-14",
   "locale": "ko-KR",
   "timezone": "Asia/Seoul",
-  "latest_published_id": "android-1.1.0-9",
+  "latest_published_id": "android-1.2.9-44",
   "store_url": "https://play.google.com/store/apps/details?id=com.bakingstudio.minizeus&hl=ko&gl=KR",
   "releases": [
+    {
+      "id": "android-1.2.9-44",
+      "version_name": "1.2.9",
+      "version_code": 44,
+      "channel": "production",
+      "status": "published",
+      "date": "2026-12-14",
+      "date_kind": "public_verified",
+      "submitted_at": "2026-12-13",
+      "published_at": null,
+      "verified_at": "2026-12-14",
+      "title": "제피라 상점 안내와 충전창 수정",
+      "summary": "번개석 충전 화면이 계정과 잔액을 확인하는 상태에서 멈추는 문제를 수정했습니다.",
+      "changes": [
+        "번개석 충전 화면이 계정과 잔액을 확인하는 상태에서 멈추는 문제를 수정했습니다.",
+        "1.2.9부터 상점의 캐릭터 탭에서 제피라를 9,800골드로 획득할 수 있습니다.",
+        "기존에 0골드로 획득한 계정은 제피라를 계속 보유합니다."
+      ],
+      "evidence": [
+        {
+          "kind": "public_store",
+          "url": "https://play.google.com/store/apps/details?id=com.bakingstudio.minizeus&hl=ko&gl=KR",
+          "observed_at": "2026-12-14T09:38:00+09:00",
+          "facts": [
+            "version_name"
+          ]
+        }
+      ],
+      "translations": {
+        "en-US": {
+          "title": "Zephyra shop update and top-up fix",
+          "summary": "Fixed an issue where the Lightning Stone top-up screen could get stuck while checking the account and balance.",
+          "changes": [
+            "Fixed an issue where the Lightning Stone top-up screen could get stuck while checking the account and balance.",
+            "Starting with version 1.2.9, Zephyra can be unlocked for 9,800 gold in the shop’s Character tab.",
+            "Accounts that previously unlocked Zephyra for 0 gold keep her."
+          ]
+        },
+        "ja-JP": {
+          "title": "ゼフィラのショップ案内とチャージ画面の修正",
+          "summary": "アカウントと残高の確認中にライトニングストーンのチャージ画面が止まる問題を修正しました。",
+          "changes": [
+            "アカウントと残高の確認中にライトニングストーンのチャージ画面が止まる問題を修正しました。",
+            "バージョン1.2.9から、ショップのキャラクタータブでゼフィラを9,800ゴールドで獲得できます。",
+            "すでに0ゴールドでゼフィラを獲得したアカウントは、引き続き所持できます。"
+          ]
+        },
+        "zh-TW": {
+          "title": "澤菲拉商店公告與儲值修正",
+          "summary": "修正雷電石儲值畫面在確認帳號及餘額時可能卡住的問題。",
+          "changes": [
+            "修正雷電石儲值畫面在確認帳號及餘額時可能卡住的問題。",
+            "自 1.2.9 版本起，可在商店的角色分頁以 9,800 金幣取得澤菲拉。",
+            "先前以 0 金幣取得澤菲拉的帳號，仍可繼續持有。"
+          ]
+        }
+      }
+    },
     {
       "id": "android-1.1.0-9",
       "version_name": "1.1.0",
@@ -338,56 +396,6 @@
           "changes": [
             "正在準備依時間順序排列的四段故事與閱讀頁面。",
             "故事及指南影片將於準備完成並確認公開後公布。"
-          ]
-        }
-      }
-    },
-    {
-      "id": "planned-1.2.0",
-      "version_name": "1.2.0",
-      "version_code": null,
-      "channel": "planned",
-      "status": "planned",
-      "date": "2026-10-20",
-      "date_kind": "plan_updated",
-      "submitted_at": null,
-      "published_at": null,
-      "verified_at": "2026-10-20",
-      "title": "인앱결제와 상점 개편",
-      "summary": "캐릭터 상품과 상점 개편을 후속 업데이트로 준비합니다.",
-      "changes": [
-        "구매·복원 기능과 이용 조건은 확정 후 안내합니다."
-      ],
-      "evidence": [
-        {
-          "kind": "approved_plan",
-          "reference": "docs/planning/zephyra-release-remaining-20261020.md",
-          "observed_at": "2026-10-20",
-          "facts": [
-            "planned_scope_only"
-          ]
-        }
-      ],
-      "translations": {
-        "en-US": {
-          "title": "In-app purchases and shop updates",
-          "summary": "Character products and shop updates are planned for a future release.",
-          "changes": [
-            "Purchase, restoration, and usage details will be announced when confirmed."
-          ]
-        },
-        "ja-JP": {
-          "title": "アプリ内購入とショップの改善",
-          "summary": "キャラクター商品とショップの改善を今後の更新として準備しています。",
-          "changes": [
-            "購入・復元機能と利用条件は確定後にお知らせします。"
-          ]
-        },
-        "zh-TW": {
-          "title": "應用程式內購與商店改版",
-          "summary": "角色商品與商店改版正規劃於後續更新推出。",
-          "changes": [
-            "購買、還原功能與使用條件將於確認後公布。"
           ]
         }
       }
