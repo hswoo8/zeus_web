@@ -47,11 +47,11 @@ footer{font-size:.875rem;color:#655864;padding-block:24px}
   <section>
     <h2>자주 묻는 질문 (FAQ)</h2>
 
-    <h3>Q1. 게임 저장 데이터는 어디에 보관되나요?</h3>
-    <p>현재 버전의 진행 데이터(레벨, 가위·의상, 인형 도감, 무대 기록)는 기기 내부의 앱 전용 저장 공간에 자동 저장됩니다. 앱을 삭제하거나 앱 데이터를 초기화하면 로컬 진행 기록이 삭제되니 삭제 전 유의해 주세요.</p>
+    <h3>Q1. 게임 저장 데이터는 어디에 보관되며 재설치 시 복원되나요?</h3>
+    <p>진행 데이터(레벨, 보유 가위·의상·재료, 타래 잔액, 소비 영수증 해시, 인형 도감, 무대 기록)는 기기 내부의 앱 전용 보안 저장소에 자동 저장됩니다. 또한 별도 회원가입 없이도 iOS에서는 기기 보안 키체인(Keychain, 기기 설정에 따라 iCloud 연동 가능)에, Android에서는 이용자 기기 설정에 따른 Google 계정 자동 백업(Auto Backup)에 최신 저장 사본(<code>save_revision</code> 기준)이 보관되어 동일 기기·계정에서 재설치 시 최신 기록을 자동으로 불러옵니다. 단, 기기 설정에서 OS 백업을 끄거나 백업·키체인을 초기화한 뒤 앱을 삭제하면 복원이 제한될 수 있으니 유의해 주세요.</p>
 
-    <h3>Q2. 전설 무기나 전설 인형은 어떻게 얻나요?</h3>
-    <p>모든 전설 무기와 방어구, 인형은 인게임 모험과 공방 제작으로도 획득할 수 있습니다. 도안 제작소나 인형 도감에서 잠긴 카드를 누른 뒤 재료 항목을 터치하면, 해당 제작서 조각이나 재료가 드랍되는 무대를 바로 확인하고 출격할 수 있습니다.</p>
+    <h3>Q2. 전설·신화 무기나 전설 인형은 어떻게 얻나요?</h3>
+    <p>모든 전설·신화 무기와 방어구, 인형은 인게임 모험과 공방 제작으로 획득할 수 있습니다. 조각을 여러 번 모을 필요 없이 테마별 영구 제작서(무기 제작서·방어구 제작서 2종)를 한 번만 획득하면 영구 해금되며, 도안 제작소나 인형 도감에서 재료 항목을 터치하면 해당 제작서나 재료가 드랍되는 무대를 바로 확인하고 출격할 수 있습니다.</p>
 
     <h3>Q3. 소리가 나지 않아요 (iPhone / iPad).</h3>
     <p>iPhone·iPad 측면의 무음 모드(벨소리/무음 스위치 또는 제어 센터 무음 아이콘) 상태와 게임 우측 상단 설정·음표 버튼의 음소거 여부를 함께 확인해 주세요. 블루투스 이어폰을 연결하면 무음 모드와 관계없이 사운드를 감상하실 수 있습니다.</p>
@@ -74,7 +74,7 @@ footer{font-size:.875rem;color:#655864;padding-block:24px}
     <p>Need help with <strong>Scissor Girl</strong> (<code>com.bakingstudio.scissorgirl</code>)? Please reach out to our support team at <a href="mailto:bakingstudio.alpha@gmail.com">bakingstudio.alpha@gmail.com</a>. We typically respond within 1–2 business days.</p>
     <ul>
       <li><strong>Include in your email</strong>: Device model (e.g., iPhone / iPad / Android), OS version, app version (1.0), and a brief description or screenshot of the issue.</li>
-      <li><strong>Save Data</strong>: Progress is saved automatically in your device's local app container; uninstalling the app removes local data.</li>
+      <li><strong>Save Data &amp; Backup</strong>: Progress is saved automatically in your device's secure app storage and mirrored via OS backup (iOS Keychain / optional iCloud; Android Google Account Auto Backup when enabled on your device) using monotonic <code>save_revision</code> protection. Disabling OS backup or resetting device keychain/backup data prior to uninstalling may prevent recovery.</li>
       <li><strong>Purchases &amp; Refunds</strong>: Use the in-app <em>Restore Purchases</em> button for non-consumable entitlements, or manage billing/refund requests via Apple (<code>reportaproblem.apple.com</code>) or Google Play Support.</li>
     </ul>
   </div>
