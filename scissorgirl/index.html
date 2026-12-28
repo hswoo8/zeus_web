@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c0d1b">
+  <meta name="description" content="가위소녀 츄와 함께 떠나는 자투리 극장 모험! 저주에 걸린 인형들을 구하고 나만의 인형 도감을 채우며, 다양한 가위와 화려한 스킬로 극장의 비밀을 밝혀보세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="가위소녀 · 하라작업소">
+  <meta property="og:title" content="가위소녀 (Scissor Girl) — 자투리 극장 액션 모험">
+  <meta property="og:description" content="저주에 걸린 인형들을 구하고 나만의 인형 도감을 채워보세요. 다양한 가위를 수집·강화하며 극장의 비밀을 밝히는 액션 RPG.">
+  <meta property="og:url" content="https://www.minizeusgame.com/scissorgirl/">
+  <meta property="og:image" content="https://www.minizeusgame.com/scissorgirl/assets/og-cover.jpg">
+  <link rel="canonical" href="https://www.minizeusgame.com/scissorgirl/">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <title>가위소녀 (Scissor Girl) 공식 홈페이지 · 하라작업소</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #140a16;
+      --panel: #211224;
+      --panel-2: #2b172e;
+      --gold: #f5c978;
+      --rose: #d95375;
+      --cream: #fff4e0;
+      --muted: #cbbbc9;
+      --line: rgba(245, 201, 120, 0.22);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(960px 500px at 50% -8%, rgba(188, 56, 98, 0.26), transparent 68%),
+        var(--bg);
+      color: var(--cream);
+      font: 1rem/1.72 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      word-break: keep-all;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1100px, 100%); margin: 0 auto; padding: 0 clamp(18px, 4vw, 40px); }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(20, 10, 22, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 14px; min-height: 68px; flex-wrap: wrap;
+    }
+    .brand-group { display: flex; align-items: center; gap: 14px; }
+    .back-studio {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.84rem; color: var(--gold); text-decoration: none;
+      padding: 5px 11px; border-radius: 999px;
+      background: rgba(245, 201, 120, 0.1); border: 1px solid var(--line);
+    }
+    .back-studio:hover { background: rgba(245, 201, 120, 0.18); }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; font-weight: 800;
+    }
+    .brand img { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--line); }
+    .brand span { display: flex; flex-direction: column; line-height: 1.15; font-size: 1.05rem; }
+    .brand small { font-size: 0.7rem; color: var(--gold); letter-spacing: 0.1em; }
+    .nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.9rem; color: var(--muted); }
+    .nav a { text-decoration: none; }
+    .nav a:hover { color: var(--cream); }
+
+    .hero {
+      padding: clamp(36px, 6vw, 64px) 0 40px;
+      display: grid; grid-template-columns: 1.05fr 1.15fr;
+      gap: 32px; align-items: center;
+    }
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; }
+    }
+    .eyebrow {
+      display: inline-block; font-size: 0.78rem; font-weight: 700;
+      letter-spacing: 0.14em; color: var(--gold);
+      background: rgba(245, 201, 120, 0.11); border: 1px solid var(--line);
+      padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.95rem, 4.4vw, 2.85rem);
+      line-height: 1.24; letter-spacing: -0.035em;
+    }
+    .hero-copy p { margin: 0 0 22px; color: var(--muted); font-size: 1.04rem; }
+    .store-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 11px 18px; border-radius: 12px; font-weight: 700; font-size: 0.93rem;
+      background: linear-gradient(135deg, #992e54, #5e1b37);
+      border: 1px solid rgba(245, 201, 120, 0.48);
+      color: var(--cream); text-decoration: none;
+    }
+    .badge.secondary {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: var(--line); color: var(--gold);
+    }
+    .hero-frame {
+      border-radius: 20px; overflow: hidden;
+      border: 1.5px solid rgba(245, 201, 120, 0.4);
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.55);
+      background: #0d060e;
+    }
+    .hero-frame img { width: 100%; height: auto; display: block; }
+
+    .strip {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 16px; margin: 12px 0 48px;
+    }
+    @media (max-width: 720px) { .strip { grid-template-columns: 1fr; } }
+    .strip-item {
+      background: rgba(33, 18, 36, 0.85);
+      border: 1px solid var(--line); border-radius: 16px;
+      padding: 18px 20px;
+    }
+    .strip-item strong { display: block; color: var(--gold); font-size: 1.06rem; margin-bottom: 4px; }
+    .strip-item span { font-size: 0.92rem; color: var(--muted); }
+
+    .section-head { margin-bottom: 24px; }
+    .section-head h2 { margin: 0 0 6px; font-size: clamp(1.45rem, 3vw, 1.95rem); color: var(--cream); }
+    .section-head p { margin: 0; color: var(--muted); }
+
+    .gallery {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px; margin-bottom: 54px;
+    }
+    @media (max-width: 780px) { .gallery { grid-template-columns: 1fr; } }
+    .shot-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 18px; overflow: hidden;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.36);
+    }
+    .shot-card img { width: 100%; height: auto; display: block; aspect-ratio: 16 / 9; object-fit: cover; }
+    .shot-body { padding: 16px 20px 20px; }
+    .shot-body h3 { margin: 0 0 6px; font-size: 1.14rem; color: var(--gold); }
+    .shot-body p { margin: 0; font-size: 0.94rem; color: var(--muted); }
+
+    .policy-section {
+      padding: 36px 0 56px;
+      border-top: 1px solid var(--line);
+    }
+    .cards {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px; margin-top: 20px;
+    }
+    @media (max-width: 780px) { .cards { grid-template-columns: 1fr; } }
+    .card {
+      display: block; text-decoration: none;
+      background: var(--panel-2); border: 1px solid var(--line);
+      border-radius: 16px; padding: 20px;
+      transition: transform .15s, border-color .15s;
+    }
+    .card:hover { transform: translateY(-2px); border-color: var(--gold); }
+    .tag {
+      display: inline-block; font-size: 0.76rem; font-weight: 700;
+      color: #2b121e; background: var(--gold);
+      padding: 2px 9px; border-radius: 99px; margin-bottom: 8px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 1.14rem; color: var(--cream); }
+    .card p { margin: 0; font-size: 0.91rem; color: var(--muted); }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 40px; font-size: 0.88rem; color: var(--muted);
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand-group">
+        <a class="back-studio" href="../">‹ 하라작업소 홈</a>
+        <a class="brand" href="./">
+          <img src="assets/app-icon.webp" width="38" height="38" alt="가위소녀 아이콘">
+          <span>가위소녀<small>SCISSOR GIRL</small></span>
+        </a>
+      </div>
+      <nav class="nav" aria-label="가위소녀 메뉴">
+        <a href="#features">게임 특징</a>
+        <a href="#gallery">인게임 화면</a>
+        <a href="./odds/">확률 공개표</a>
+        <a href="./privacy/">개인정보처리방침</a>
+        <a href="./support/">고객지원</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="sg-headline">
+      <div class="hero-copy">
+        <span class="eyebrow">HARA WORKSHOP · DARK FAIRY-TALE ACTION RPG</span>
+        <h1 id="sg-headline">가위소녀 츄와 함께 떠나는<br>자투리 극장 모험!</h1>
+        <p>
+          저주에 걸린 인형들을 구하고, 나만의 인형 도감을 채워보세요.<br>
+          다양한 가위를 수집하고 강화하며, 화려한 스킬로 극장의 비밀을 밝혀보세요!
+        </p>
+        <div class="store-badges">
+          <span class="badge">App Store · iOS 1.0 출시 준비 중</span>
+          <span class="badge">Google Play · Android 출시 준비 중</span>
+          <a class="badge secondary" href="#policies">공식 정책 · 확률표 ↓</a>
+        </div>
+      </div>
+      <div class="hero-frame">
+        <img src="assets/shot-01-workshop.webp" width="1280" height="720" alt="재봉 공방에서 별빛 자수가위를 들고 서 있는 가위소녀 츄" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="strip" id="features" aria-label="핵심 게임 특징">
+      <div class="strip-item">
+        <strong>9종 테마 가위 &amp; 파괴 없는 모루 강화</strong>
+        <span>무쇠 수습 가위부터 별빛 자수, 비취 유령 대가위까지! 실패해도 하락·파괴 없는 모루 제련과 공방 도안 제작을 지원합니다.</span>
+      </div>
+      <div class="strip-item">
+        <strong>3대 가위 유파 &amp; 실시간 무대 리허설</strong>
+        <span>환영 절단 · 별빛 비침 · 태엽 인형극 세 유파의 스킬을 선택 전 무대 위에서 직접 시연해 보고 나만의 액션을 완성하세요.</span>
+      </div>
+      <div class="strip-item">
+        <strong>15종 인형 도감 &amp; 4대 극단 세트 효과</strong>
+        <span>서커스 · 황동 · 성당 · 오페라 극단의 인형 동료들을 정화하고 3슬롯에 편성해 강력한 극단 시너지를 발휘하세요.</span>
+      </div>
+    </section>
+
+    <section aria-labelledby="gallery-title" id="gallery">
+      <div class="section-head">
+        <h2 id="gallery-title">인게임 실제 플레이 화면</h2>
+        <p>자투리 극장의 4막 무대와 보스전, 도안 제작소와 인형 도감을 미리 만나보세요.</p>
+      </div>
+      <div class="gallery">
+        <article class="shot-card">
+          <img src="assets/shot-02-skill.webp" width="1280" height="720" loading="lazy" alt="4-1 가면 무도회 무대에서 별빛 은하수 폭격 스킬을 시전하는 장면">
+          <div class="shot-body">
+            <h3>화려한 유파 궁극기와 타격감</h3>
+            <p>별빛 은하수 폭격, 환영 대가위, 태엽 총진격 등 유파마다 개성 넘치는 가위 액션으로 저주받은 무대를 정화합니다.</p>
+          </div>
+        </article>
+        <article class="shot-card">
+          <img src="assets/shot-03-carousel.webp" width="1280" height="720" loading="lazy" alt="1-5 토끼 단장의 황금 회전목마 보스 패턴 교전 장면">
+          <div class="shot-body">
+            <h3>극장 보스들과의 손맛 있는 대결</h3>
+            <p>황금 회전목마를 돌리는 토끼 단장, 연쇄 반사 거울의 신부, 마리오네트 여왕과 제1마녀까지 고유 패턴을 파훼하세요.</p>
+          </div>
+        </article>
+        <article class="shot-card">
+          <img src="assets/shot-04-codex.webp" width="1280" height="720" loading="lazy" alt="15종 인형 도감과 태엽 목마 토끼 단원 상세 화면">
+          <div class="shot-body">
+            <h3>나만의 인형 도감 수집과 육성</h3>
+            <p>황금 솜양부터 태엽 목마 토끼 단원까지 15종의 귀여운 봉제·태엽 인형을 수집하고 극단 세트 효과를 조합할 수 있습니다.</p>
+          </div>
+        </article>
+        <article class="shot-card">
+          <img src="assets/shot-05-craft.webp" width="1280" height="720" loading="lazy" alt="재봉 공방 무기·방어구 도안 제작 화면">
+          <div class="shot-body">
+            <h3>공방 도안 제작과 이야기</h3>
+            <p>무대에서 모은 단추, 순백 솜, 벨벳 옷감과 도안 조각으로 전설 가위와 의상을 직접 재단해 제작할 수 있습니다.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="policy-section" id="policies" aria-labelledby="policy-title">
+      <div class="section-head">
+        <h2 id="policy-title">공식 정책 · 확률 정보공개 · 고객지원</h2>
+        <p>투명한 확률 공개와 안전한 개인정보 보호 원칙을 준수합니다.</p>
+      </div>
+      <div class="cards">
+        <a class="card" href="./privacy/">
+          <span class="tag">Privacy Policy</span>
+          <h3>개인정보처리방침 ›</h3>
+          <p>기기 내 저장 데이터, 외부 광고 추적 미사용(No Tracking), 스토어 결제 및 삭제 요청 안내 (KO / EN)</p>
+        </a>
+        <a class="card" href="./odds/">
+          <span class="tag">Probability Table</span>
+          <h3>확률형 아이템 및 강화 확률표 ›</h3>
+          <p>별빛 상점 3종 배너별 개별 획득 확률(168,000 정수 가중치 1:1), 50회 확정 천장 및 모루 강화 확률 공개</p>
+        </a>
+        <a class="card" href="./support/">
+          <span class="tag">Customer Support</span>
+          <h3>고객지원 및 FAQ ›</h3>
+          <p>저장 데이터 안내, 구매 복원·청약철회 절차, 권장 사양 및 1:1 이메일 문의 안내 (KO / EN)</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>
+        <strong>하라작업소 (HARA WORKSHOP)</strong> · 가위소녀 (Scissor Girl)<br>
+        문의 이메일: <a href="mailto:bakingstudio.alpha@gmail.com">bakingstudio.alpha@gmail.com</a>
+      </div>
+      <div>
+        <a href="../">하라작업소 전체 게임</a> &nbsp;·&nbsp;
+        <a href="./privacy/">개인정보처리방침</a> &nbsp;·&nbsp;
+        <a href="./odds/">확률 공개표</a> &nbsp;·&nbsp;
+        <a href="./support/">고객지원</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
