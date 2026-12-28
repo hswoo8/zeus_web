@@ -12,7 +12,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:#fcfaf6;color:#2b2331;font:1rem/1.72 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all}
 header{background:#281324;color:#fff9eb;border-bottom:4px solid #dca858}
-header>div,main{max-width:920px;margin:auto;padding:26px clamp(16px,4vw,40px)}
+header>div,main{max-width:940px;margin:auto;padding:26px clamp(16px,4vw,40px)}
 header>div{padding-block:36px}
 nav{font-size:.9rem;margin-bottom:10px}
 nav a{color:#ffdca3;text-decoration:none}
@@ -27,7 +27,7 @@ section p,section ul{margin-top:8px}
 ul{padding-left:20px;margin-bottom:0}
 li{margin-top:4px}
 .table-wrap{overflow-x:auto;margin-top:12px;border:1px solid #e1d5c7;border-radius:12px;background:#fff}
-table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:560px}
+table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:580px}
 th,td{padding:10px 12px;border-bottom:1px solid #eee5da;text-align:left;vertical-align:top}
 th{background:#f7efe5;color:#4a2031;font-weight:700}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -46,118 +46,118 @@ footer{font-size:.875rem;color:#655864;padding-block:24px}
   <div>
     <nav><a href="../../">‹ 하라작업소 홈</a> &nbsp;|&nbsp; <a href="../">가위소녀 홈</a> &nbsp;|&nbsp; <a href="../privacy/">개인정보처리방침</a> &nbsp;|&nbsp; <a href="../support/">고객지원</a></nav>
     <h1>확률형 아이템 및 강화 확률 공개표</h1>
-    <p>가위소녀 v1.0 실제 인게임 정수 가중치 테이블(168,000 티켓 분모) 1:1 기준 · 기준일: 2026년 12월 28일</p>
+    <p>가위소녀 v1.0 실제 인게임 정수 가중치 테이블(504,000 티켓 분모 · 9테마 장비 기준) 1:1 반영 · 기준일: 2026년 12월 28일</p>
   </div>
 </header>
 <main>
   <p class="lead">
-    가위소녀의 모든 뽑기(별빛 상점)와 모루 강화 확률은 인게임 실행 코드의 동일한 정수 가중치 테이블에서 계산되며, 변동 확률이나 숨겨진 조작 없이 아래 표와 100% 동일하게 적용됩니다(백분율은 소수점 다섯째 자리에서 반올림하여 넷째 자리까지 표기, 정확한 분수 가중치 병기).
+    가위소녀의 모든 뽑기(별빛 상점)와 모루 강화 확률은 인게임 실행 코드의 동일한 정수 가중치 테이블(총 504,000 티켓)에서 계산되며, 변동 확률이나 숨겨진 조작 없이 아래 표와 100% 동일하게 적용됩니다(백분율은 소수점 다섯째 자리에서 반올림하여 넷째 자리까지 표기, 정확한 분수 가중치 병기).
   </p>
 
   <section>
-    <h2>1. 별빛 상점 공통 비용 · 10회 보정 · 배너별 확정 천장 규칙</h2>
+    <h2>1. 별빛 상점 공통 비용 · 10회 보정 · 배너별 독립 확정 천장 규칙</h2>
     <ul>
       <li><strong>이용 재화</strong>: 1회 뽑기 <strong>별빛 타래 100개</strong> / 10회 연속 뽑기 <strong>별빛 타래 900개</strong> (10% 할인).</li>
-      <li><strong>배너별 독립 확정 천장(Pity) 및 시즌 이월</strong>: 각 배너는 서로 독립된 천장 카운터를 가집니다(<code>별빛 자수 세트</code> · <code>비취·황실 세트</code> · <code>상시 오르골 뽑기</code>: <strong>최대 50회</strong> / <code>심연의 일식 세트</code>: <strong>최대 80회</strong>). 천장 직전까지 최고 등급 미획득 시 <strong>마지막 천장 회차(50번째 또는 80번째)에서 해당 배너의 최고 등급 장비 중 1종이 100% 균등 확률로 확정</strong> 출현하며, 천장 도달 전이라도 최고 등급 획득 시 해당 배너 카운터가 즉시 0으로 초기화됩니다. 시즌(28일 오픈 + 2일 휴식)이 바뀌어도 누적된 천장 카운터는 소멸하지 않고 그대로 이월됩니다.
-        <br><em>※ 별빛 자수 세트의 경우 최초 진행 중에는 초기 보정(+30/50)이 1회 적용되어 첫 영웅 장비 확정까지 최대 20회만 소요됩니다.</em></li>
+      <li><strong>배너별 독립 확정 천장(Pity) 및 시즌 이월</strong>: 각 배너는 서로 독립된 천장 카운터를 가집니다(<code>별빛·달빛 세트</code> · <code>비취 혼불 세트</code> · <code>상시 오르골 뽑기</code>: <strong>최대 50회</strong> / <code>심연의 일식 세트</code>: <strong>최대 80회</strong>). 천장 직전까지 최고 등급 미획득 시 <strong>마지막 천장 회차(50번째 또는 80번째)에서 해당 배너의 최고 등급 장비 중 1종이 100% 균등 확률로 확정</strong> 출현하며, 천장 도달 전이라도 최고 등급 획득 시 해당 배너 카운터가 즉시 0으로 초기화됩니다. 시즌(28일 오픈 + 2일 휴식)이 바뀌어도 누적된 천장 카운터는 소멸하지 않고 그대로 이월됩니다.
+        <br><em>※ 별빛·달빛 세트의 경우 최초 진행 중에는 초기 보정(+30/50)이 1회 적용되어 첫 영웅 장비 확정까지 최대 20회만 소요됩니다.</em></li>
       <li><strong>10회 연속 뽑기 희귀 이상 확정 보정</strong>: 10회 연속 뽑기 시 1~9번째 결과에 희귀 등급 이상 항목(<code>희귀/영웅/전설/신화 장비</code> 또는 <code>축복의 강화서 ×2</code>)이 하나도 포함되지 않았고 10번째가 최고 등급 천장 시점이 아닐 경우, <strong>10번째 슬롯은 일반·고급 항목을 제외한 '희귀 등급 이상 항목'들의 기존 가중치 비례 확률로 100% 보정</strong> 추첨됩니다.</li>
     </ul>
   </section>
 
   <section>
-    <h2>2. 배너 ① — 별빛 자수 세트 (영웅 픽업)</h2>
+    <h2>2. 배너 ① — 별빛·달빛 세트 (영웅 픽업)</h2>
     <p>2-6 정화 및 영웅 장비 해금 시 개방 · 최고 등급: <strong>영웅 (합산 22.0000%)</strong></p>
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>등급 / 구분</th><th>포함 아이템 목록 (종수)</th><th class="num">개별 가중치(/168,000)</th><th class="num">개별 확률</th><th class="num">구분 합산 확률</th></tr>
+          <tr><th>등급 / 구분</th><th>포함 아이템 목록 (종수)</th><th class="num">개별 가중치(/504,000)</th><th class="num">개별 확률</th><th class="num">구분 합산 확률</th></tr>
         </thead>
         <tbody>
-          <tr><td class="rank-hero">영웅 장비</td><td>별빛 자수가위, 별빛 자수 신사모, 별빛 자수 코트, 별빛 자수 골무장갑, 별빛 자수 장화, 별빛 자수 노리개 (6종)</td><td class="num">각 6,160</td><td class="num">각 3.6667%</td><td class="num">22.0000%</td></tr>
-          <tr><td class="rank-rare">희귀 장비</td><td>핑킹가위, 초승달 은빛가위, 달빛 실크 실린더, 진홍 벨벳 예복, 은빛 수호 골무, 태엽 날개 부츠, 별빛 실패 노리개 (7종)</td><td class="num">각 8,160</td><td class="num">각 4.8571%</td><td class="num">34.0000%</td></tr>
-          <tr><td class="rank-rare">희귀 소모품</td><td>축복의 강화서 ×2 (1종)</td><td class="num">23,520</td><td class="num">14.0000%</td><td class="num">14.0000%</td></tr>
-          <tr><td>고급 장비</td><td>황실 황동가위, 황동 바늘핀 베레모, 가죽 재단 작업복, 황동 재단 골무, 황동 버클 재단화, 운명의 붉은 실반지 (6종)</td><td class="num">각 4,480</td><td class="num">각 2.6667%</td><td class="num">16.0000%</td></tr>
-          <tr><td>고급 재료</td><td>벨벳 옷감 ×2 · 단추 ×5 묶음 (1종)</td><td class="num">13,440</td><td class="num">8.0000%</td><td class="num">8.0000%</td></tr>
-          <tr><td>일반 장비</td><td>무쇠 수습 가위, 수습 모직 베레모, 수습생 무명 앞치마, 무명 시침 골무, 꿰맨 가죽 단화, 무명 실매듭 반지 (6종)</td><td class="num">각 1,680</td><td class="num">각 1.0000%</td><td class="num">6.0000%</td></tr>
-          <tr><th colspan="2">합계 (총 27종)</th><th class="num">168,000</th><th class="num">—</th><th class="num">100.0000%</th></tr>
+          <tr><td class="rank-hero">영웅 장비 (2테마)</td><td>별빛 자수 세트 6종(별빛 자수가위 + 방어구·노리개 5부위) + 달빛 은실 세트 6종(초승달 은빛가위 + 방어구·노리개 5부위) (총 12종)</td><td class="num">각 9,240</td><td class="num">각 1.8333%</td><td class="num">22.0000%</td></tr>
+          <tr><td class="rank-rare">희귀 장비</td><td>태엽 벨벳 세트 6종(핑킹가위 + 태엽 실린더·진홍 벨벳 예복·은빛 태엽 골무·태엽 날개 부츠·태엽 실패 노리개)</td><td class="num">각 28,560</td><td class="num">각 5.6667%</td><td class="num">34.0000%</td></tr>
+          <tr><td class="rank-rare">희귀 소모품</td><td>축복의 강화서 ×2 (1종)</td><td class="num">70,560</td><td class="num">14.0000%</td><td class="num">14.0000%</td></tr>
+          <tr><td>고급 장비</td><td>황동 재단 세트 6종(황실 황동가위 + 방어구·반지 5부위)</td><td class="num">각 13,440</td><td class="num">각 2.6667%</td><td class="num">16.0000%</td></tr>
+          <tr><td>고급 재료</td><td>벨벳 옷감 ×2 · 단추 ×5 묶음 (1종)</td><td class="num">40,320</td><td class="num">8.0000%</td><td class="num">8.0000%</td></tr>
+          <tr><td>일반 장비</td><td>수습 무명 세트 6종(무쇠 수습 가위 + 방어구·반지 5부위)</td><td class="num">각 5,040</td><td class="num">각 1.0000%</td><td class="num">6.0000%</td></tr>
+          <tr><th colspan="2">합계 (총 32종)</th><th class="num">504,000</th><th class="num">—</th><th class="num">100.0000%</th></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">50회(첫 크레딧 적용 시 20회) 천장 도달 시: 위 영웅 장비 6종 중 1종 각 16.6667%(1/6) 확정.</p>
+    <p class="note">50회(첫 크레딧 적용 시 20회) 천장 도달 시: 위 영웅 장비 12종 중 1종 각 8.3333%(1/12) 확정.</p>
   </section>
 
   <section>
-    <h2>3. 배너 ② — 비취·황실 세트 (전설 집중 픽업)</h2>
-    <p>전설 장비 해금 조건 달성 시 개방 · 전설 확률 <strong>3.5000% 전체를 비취 유령 대가위 + 별빛 황실 방어구·노리개 6종에 100% 집중</strong></p>
+    <h2>3. 배너 ② — 비취 혼불 세트 (전설 집중 픽업)</h2>
+    <p>전설 도안 해금, 4-6 정화, 또는 2-6 정화 후 Lv.25 달성 시 개방 · 전설 확률 <strong>3.5000% 전체를 비취 유령 대가위 + 비취 혼불 방어구·노리개 5부위(총 6종)에 100% 집중</strong></p>
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>등급 / 구분</th><th>포함 아이템 목록 (종수)</th><th class="num">개별 가중치(/168,000)</th><th class="num">개별 확률</th><th class="num">구분 합산 확률</th></tr>
+          <tr><th>등급 / 구분</th><th>포함 아이템 목록 (종수)</th><th class="num">개별 가중치(/504,000)</th><th class="num">개별 확률</th><th class="num">구분 합산 확률</th></tr>
         </thead>
         <tbody>
-          <tr><td class="rank-leg">전설 장비 (픽업)</td><td>비취 유령 대가위, 별빛 재단왕의 금관, 황실 별빛 대재단복, 황실 금강 골무장갑, 성운 자수 황실부츠, 비취 혼불 노리개 (6종)</td><td class="num">각 980</td><td class="num">각 0.5833%</td><td class="num">3.5000%</td></tr>
-          <tr><td class="rank-hero">영웅 장비</td><td>별빛 자수 무기·방어구·노리개 (6종)</td><td class="num">각 2,380</td><td class="num">각 1.4167%</td><td class="num">8.5000%</td></tr>
-          <tr><td class="rank-rare">희귀 장비</td><td>핑킹·초승달 가위 및 달빛 은실 방어구·노리개 (7종)</td><td class="num">각 4,080</td><td class="num">각 2.4286%</td><td class="num">17.0000%</td></tr>
-          <tr><td class="rank-rare">희귀 소모품</td><td>축복의 강화서 ×2 (1종)</td><td class="num">11,760</td><td class="num">7.0000%</td><td class="num">7.0000%</td></tr>
-          <tr><td>고급 장비</td><td>황실 황동가위 및 숙련 재단 방어구·반지 (6종)</td><td class="num">각 6,720</td><td class="num">각 4.0000%</td><td class="num">24.0000%</td></tr>
-          <tr><td>고급 소모품</td><td>축복의 강화서 ×1 (1종)</td><td class="num">16,800</td><td class="num">10.0000%</td><td class="num">10.0000%</td></tr>
-          <tr><td>고급 재료</td><td>벨벳 옷감 ×2 · 단추 ×5 묶음 (1종)</td><td class="num">20,160</td><td class="num">12.0000%</td><td class="num">12.0000%</td></tr>
-          <tr><td>일반 장비</td><td>무쇠 수습 가위 및 수습 방어구·반지 (6종)</td><td class="num">각 5,040</td><td class="num">각 3.0000%</td><td class="num">18.0000%</td></tr>
-          <tr><th colspan="2">합계 (총 34종)</th><th class="num">168,000</th><th class="num">—</th><th class="num">100.0000%</th></tr>
+          <tr><td class="rank-leg">전설 장비 (픽업)</td><td>비취 유령 대가위, 비취 혼불 금관, 비취 혼불 대재단복, 비취 혼불 골무장갑, 비취 혼불 비단화, 비취 혼불 노리개 (6종)</td><td class="num">각 2,940</td><td class="num">각 0.5833%</td><td class="num">3.5000%</td></tr>
+          <tr><td class="rank-hero">영웅 장비</td><td>별빛 자수 세트 6종 + 달빛 은실 세트 6종 (총 12종)</td><td class="num">각 3,570</td><td class="num">각 0.7083%</td><td class="num">8.5000%</td></tr>
+          <tr><td class="rank-rare">희귀 장비</td><td>태엽 벨벳 세트 (6종)</td><td class="num">각 14,280</td><td class="num">각 2.8333%</td><td class="num">17.0000%</td></tr>
+          <tr><td class="rank-rare">희귀 소모품</td><td>축복의 강화서 ×2 (1종)</td><td class="num">35,280</td><td class="num">7.0000%</td><td class="num">7.0000%</td></tr>
+          <tr><td>고급 장비</td><td>황동 재단 세트 (6종)</td><td class="num">각 20,160</td><td class="num">각 4.0000%</td><td class="num">24.0000%</td></tr>
+          <tr><td>고급 소모품</td><td>축복의 강화서 ×1 (1종)</td><td class="num">50,400</td><td class="num">10.0000%</td><td class="num">10.0000%</td></tr>
+          <tr><td>고급 재료</td><td>벨벳 옷감 ×2 · 단추 ×5 묶음 (1종)</td><td class="num">60,480</td><td class="num">12.0000%</td><td class="num">12.0000%</td></tr>
+          <tr><td>일반 장비</td><td>수습 무명 세트 (6종)</td><td class="num">각 15,120</td><td class="num">각 3.0000%</td><td class="num">18.0000%</td></tr>
+          <tr><th colspan="2">합계 (총 39종)</th><th class="num">504,000</th><th class="num">—</th><th class="num">100.0000%</th></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">50회 천장 도달 시: 위 픽업 전설 장비 6종 중 1종 각 16.6667%(1/6) 확정.</p>
+    <p class="note">50회 천장 도달 시: 위 비취 혼불 전설 장비 6종 중 1종 각 16.6667%(1/6) 확정.</p>
   </section>
 
   <section>
     <h2>4. 배너 ③ — 심연의 일식 세트 (신화 집중 픽업)</h2>
-    <p>2-6 정화 후 Lv.25 달성 또는 4-6 정화 시 개방 · 최고 등급: <strong>신화 (합산 1.5000% · 독립 80회 확정 천장)</strong></p>
+    <p>전설 도안 해금, 4-6 정화, 또는 2-6 정화 후 Lv.25 달성 시 개방 · 최고 등급: <strong>신화 (합산 1.5000% · 독립 80회 확정 천장)</strong></p>
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>등급 / 구분</th><th>포함 아이템 목록 (종수)</th><th class="num">개별 가중치(/168,000)</th><th class="num">개별 확률</th><th class="num">구분 합산 확률</th></tr>
+          <tr><th>등급 / 구분</th><th>포함 아이템 목록 (종수)</th><th class="num">개별 가중치(/504,000)</th><th class="num">개별 확률</th><th class="num">구분 합산 확률</th></tr>
         </thead>
         <tbody>
-          <tr><td class="rank-myth">신화 장비 (픽업)</td><td>심연의 일식 대가위, 심연의 일식 면류관, 심연의 일식 황실 예복, 심연의 일식 금실 장갑, 심연의 일식 차원 각반, 심연의 일식 황혼 브로치 (6종)</td><td class="num">각 420</td><td class="num">각 0.2500%</td><td class="num">1.5000%</td></tr>
-          <tr><td class="rank-leg">전설 장비</td><td>비취 유령 대가위, 홍련 혈연 대가위, 천상 성운 대가위 + 별빛 황실 방어구·노리개 5부위 (8종)</td><td class="num">각 630</td><td class="num">각 0.3750%</td><td class="num">3.0000%</td></tr>
-          <tr><td class="rank-hero">영웅 장비</td><td>별빛 자수 무기·방어구·노리개 (6종)</td><td class="num">각 2,380</td><td class="num">각 1.4167%</td><td class="num">8.5000%</td></tr>
-          <tr><td class="rank-rare">희귀 장비</td><td>희귀 가위 2종 + 달빛 은실 5부위 (7종)</td><td class="num">각 4,080</td><td class="num">각 2.4286%</td><td class="num">17.0000%</td></tr>
-          <tr><td class="rank-rare">희귀 소모품</td><td>축복의 강화서 ×2 (1종)</td><td class="num">11,760</td><td class="num">7.0000%</td><td class="num">7.0000%</td></tr>
-          <tr><td>고급 장비</td><td>고급 가위 1종 + 숙련 재단 5부위 (6종)</td><td class="num">각 6,720</td><td class="num">각 4.0000%</td><td class="num">24.0000%</td></tr>
-          <tr><td>고급 소모품</td><td>축복의 강화서 ×1 (1종)</td><td class="num">15,120</td><td class="num">9.0000%</td><td class="num">9.0000%</td></tr>
-          <tr><td>고급 재료</td><td>벨벳 옷감 ×2 · 단추 ×5 묶음 (1종)</td><td class="num">20,160</td><td class="num">12.0000%</td><td class="num">12.0000%</td></tr>
-          <tr><td>일반 장비</td><td>일반 가위 1종 + 수습 5부위 (6종)</td><td class="num">각 5,040</td><td class="num">각 3.0000%</td><td class="num">18.0000%</td></tr>
-          <tr><th colspan="2">합계 (총 42종)</th><th class="num">168,000</th><th class="num">—</th><th class="num">100.0000%</th></tr>
+          <tr><td class="rank-myth">신화 장비 (픽업)</td><td>심연의 일식 대가위, 심연의 일식 면류관, 심연의 일식 황실 예복, 심연의 일식 금실 장갑, 심연의 일식 차원 각반, 심연의 일식 황혼 브로치 (6종)</td><td class="num">각 1,260</td><td class="num">각 0.2500%</td><td class="num">1.5000%</td></tr>
+          <tr><td class="rank-leg">전설 장비 (3테마)</td><td>비취 혼불 세트 6종 + 홍련 혈연 세트 6종 + 천상 성운 세트 6종 (총 18종)</td><td class="num">각 840</td><td class="num">각 0.1667%</td><td class="num">3.0000%</td></tr>
+          <tr><td class="rank-hero">영웅 장비 (2테마)</td><td>별빛 자수 세트 6종 + 달빛 은실 세트 6종 (총 12종)</td><td class="num">각 3,570</td><td class="num">각 0.7083%</td><td class="num">8.5000%</td></tr>
+          <tr><td class="rank-rare">희귀 장비</td><td>태엽 벨벳 세트 (6종)</td><td class="num">각 14,280</td><td class="num">각 2.8333%</td><td class="num">17.0000%</td></tr>
+          <tr><td class="rank-rare">희귀 소모품</td><td>축복의 강화서 ×2 (1종)</td><td class="num">35,280</td><td class="num">7.0000%</td><td class="num">7.0000%</td></tr>
+          <tr><td>고급 장비</td><td>황동 재단 세트 (6종)</td><td class="num">각 20,160</td><td class="num">각 4.0000%</td><td class="num">24.0000%</td></tr>
+          <tr><td>고급 소모품</td><td>축복의 강화서 ×1 (1종)</td><td class="num">45,360</td><td class="num">9.0000%</td><td class="num">9.0000%</td></tr>
+          <tr><td>고급 재료</td><td>벨벳 옷감 ×2 · 단추 ×5 묶음 (1종)</td><td class="num">60,480</td><td class="num">12.0000%</td><td class="num">12.0000%</td></tr>
+          <tr><td>일반 장비</td><td>수습 무명 세트 (6종)</td><td class="num">각 15,120</td><td class="num">각 3.0000%</td><td class="num">18.0000%</td></tr>
+          <tr><th colspan="2">합계 (총 57종)</th><th class="num">504,000</th><th class="num">—</th><th class="num">100.0000%</th></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">80회 천장 도달 시: 위 픽업 신화 장비 6종 중 1종 각 16.6667%(1/6) 확정(소모품 제외). ※ 심연의 일식 부위별 영구 제작 도안은 상점·뽑기에 포함되지 않으며 인게임 보스 정화(4-6 0.8% · 앙코르 1.3% · 제1마녀 2.0%)로만 획득할 수 있습니다.</p>
+    <p class="note">80회 천장 도달 시: 위 픽업 신화 장비 6종 중 1종 각 16.6667%(1/6) 확정(소모품 제외). ※ 심연의 일식 무기·방어구 영구 제작서는 상점·뽑기에 포함되지 않으며 인게임 정화(3-5 0.25% · 3-6 0.45% · 4-4~5 0.5% · 4-6 0.8% · 앙코르 1.3% · 제1마녀 2.0%)로만 획득할 수 있습니다.</p>
   </section>
 
   <section>
     <h2>5. 배너 ④ — 상시 오르골 뽑기</h2>
-    <h3>5-1. 전설 등급 해금 이후 (전설 8종 전체 균등 포함)</h3>
+    <h3>5-1. 전설 등급 해금 이후 (전설 3테마 18종 전체 균등 포함)</h3>
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>등급 / 구분</th><th>포함 아이템 목록 (종수)</th><th class="num">개별 가중치(/168,000)</th><th class="num">개별 확률</th><th class="num">구분 합산 확률</th></tr>
+          <tr><th>등급 / 구분</th><th>포함 아이템 목록 (종수)</th><th class="num">개별 가중치(/504,000)</th><th class="num">개별 확률</th><th class="num">구분 합산 확률</th></tr>
         </thead>
         <tbody>
-          <tr><td class="rank-leg">전설 장비</td><td>비취 유령 대가위, 홍련 혈연 대가위, 천상 성운 대가위 + 별빛 황실 방어구·노리개 5부위 (총 8종)</td><td class="num">각 735</td><td class="num">각 0.4375%</td><td class="num">3.5000%</td></tr>
-          <tr><td class="rank-hero">영웅 장비</td><td>별빛 자수 무기·방어구·노리개 (6종)</td><td class="num">각 2,380</td><td class="num">각 1.4167%</td><td class="num">8.5000%</td></tr>
-          <tr><td class="rank-rare">희귀 장비</td><td>희귀 가위 2종 + 달빛 은실 5부위 (7종)</td><td class="num">각 4,080</td><td class="num">각 2.4286%</td><td class="num">17.0000%</td></tr>
-          <tr><td class="rank-rare">희귀 소모품</td><td>축복의 강화서 ×2 (1종)</td><td class="num">11,760</td><td class="num">7.0000%</td><td class="num">7.0000%</td></tr>
-          <tr><td>고급 장비</td><td>고급 가위 1종 + 숙련 재단 5부위 (6종)</td><td class="num">각 6,720</td><td class="num">각 4.0000%</td><td class="num">24.0000%</td></tr>
-          <tr><td>고급 소모품</td><td>축복의 강화서 ×1 (1종)</td><td class="num">16,800</td><td class="num">10.0000%</td><td class="num">10.0000%</td></tr>
-          <tr><td>고급 재료</td><td>벨벳 옷감 ×2 · 단추 ×5 묶음 (1종)</td><td class="num">20,160</td><td class="num">12.0000%</td><td class="num">12.0000%</td></tr>
-          <tr><td>일반 장비</td><td>일반 가위 1종 + 수습 5부위 (6종)</td><td class="num">각 5,040</td><td class="num">각 3.0000%</td><td class="num">18.0000%</td></tr>
-          <tr><th colspan="2">합계 (총 36종)</th><th class="num">168,000</th><th class="num">—</th><th class="num">100.0000%</th></tr>
+          <tr><td class="rank-leg">전설 장비 (3테마)</td><td>비취 혼불 세트 6종 + 홍련 혈연 세트 6종 + 천상 성운 세트 6종 (총 18종)</td><td class="num">각 980</td><td class="num">각 0.1944%</td><td class="num">3.5000%</td></tr>
+          <tr><td class="rank-hero">영웅 장비 (2테마)</td><td>별빛 자수 세트 6종 + 달빛 은실 세트 6종 (총 12종)</td><td class="num">각 3,570</td><td class="num">각 0.7083%</td><td class="num">8.5000%</td></tr>
+          <tr><td class="rank-rare">희귀 장비</td><td>태엽 벨벳 세트 (6종)</td><td class="num">각 14,280</td><td class="num">각 2.8333%</td><td class="num">17.0000%</td></tr>
+          <tr><td class="rank-rare">희귀 소모품</td><td>축복의 강화서 ×2 (1종)</td><td class="num">35,280</td><td class="num">7.0000%</td><td class="num">7.0000%</td></tr>
+          <tr><td>고급 장비</td><td>황동 재단 세트 (6종)</td><td class="num">각 20,160</td><td class="num">각 4.0000%</td><td class="num">24.0000%</td></tr>
+          <tr><td>고급 소모품</td><td>축복의 강화서 ×1 (1종)</td><td class="num">50,400</td><td class="num">10.0000%</td><td class="num">10.0000%</td></tr>
+          <tr><td>고급 재료</td><td>벨벳 옷감 ×2 · 단추 ×5 묶음 (1종)</td><td class="num">60,480</td><td class="num">12.0000%</td><td class="num">12.0000%</td></tr>
+          <tr><td>일반 장비</td><td>수습 무명 세트 (6종)</td><td class="num">각 15,120</td><td class="num">각 3.0000%</td><td class="num">18.0000%</td></tr>
+          <tr><th colspan="2">합계 (총 51종)</th><th class="num">504,000</th><th class="num">—</th><th class="num">100.0000%</th></tr>
         </tbody>
       </table>
     </div>
     <h3>5-2. 전설 등급 해금 이전 (영웅 상한 구간)</h3>
-    <p>전설 등급 해금 전에는 전설 슬롯(3.5000%)이 고급 장비 풀에 합산되어 고급 장비 합산 확률이 <strong>27.5000%</strong>(6종 각 <code>7,700 / 168,000 = 4.5833%</code>)가 되며, 나머지 등급 확률(영웅 8.5000%, 희귀 장비 17.0000%, 희귀 소모품 7.0000%, 고급 소모품 10.0000%, 고급 재료 12.0000%, 일반 장비 18.0000%)은 위 표와 동일합니다(50회 천장 시 영웅 6종 중 1종 확정).</p>
+    <p>전설 등급 해금 전에는 전설 슬롯(3.5000%)이 고급 장비 풀에 합산되어 고급 장비 합산 확률이 <strong>27.5000%</strong>(6종 각 <code>23,100 / 504,000 = 4.5833%</code>)가 되며, 나머지 등급 확률(영웅 12종 합산 8.5000%, 희귀 6종 합산 17.0000%, 희귀 소모품 7.0000%, 고급 소모품 10.0000%, 고급 재료 12.0000%, 일반 6종 합산 18.0000%)은 위 표와 동일합니다(50회 천장 시 영웅 12종 중 1종 확정).</p>
   </section>
 
   <section>
