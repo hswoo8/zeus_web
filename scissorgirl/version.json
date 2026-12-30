@@ -1,0 +1,18 @@
+{
+  "ios": {
+    "min_build": 1,
+    "latest_build": 1,
+    "latest_version": "1.0.0",
+    "store_url": "https://apps.apple.com/app/id6852747013",
+    "force_message": "극장에 입장하려면 최신 버전 업데이트가 필요해요.",
+    "recommend_message": "새로운 무대가 준비됐어요. 지금 업데이트할까요?"
+  },
+  "android": {
+    "min_build": 1,
+    "latest_build": 1,
+    "latest_version": "1.0.0",
+    "store_url": "https://play.google.com/store/apps/details?id=com.bakingstudio.scissorgirl",
+    "force_message": "극장에 입장하려면 최신 버전 업데이트가 필요해요.",
+    "recommend_message": "새로운 무대가 준비됐어요. 지금 업데이트할까요?"
+  }
+}
